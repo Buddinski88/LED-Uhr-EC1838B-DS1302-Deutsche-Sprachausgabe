@@ -1,6 +1,6 @@
 # Deutsche Sprachausgabe für die Rotation LED Uhr EC1838B (DS1302)
 
-Der beliebte Lötbausatz „Rotation LED Uhr DS1302“ (Platine **EC1838B**) kann die Uhrzeit und Temperatur ansagen, ab Werk aber nur auf Chinesisch oder Englisch. Hier steht, wie die Uhr Deutsch spricht.
+Der beliebte Lötbausatz [„Rotation LED Uhr DS1302“](https://www.roboter-bausatz.de/p/bausatz-rotation-led-uhr-ds1302) (Platine **EC1838B**) kann die Uhrzeit und Temperatur ansagen, ab Werk aber nur auf Chinesisch oder Englisch. Hier steht, wie die Uhr Deutsch spricht.
 
 <p align="center">
   <img src="bilder/uhrzeit.jpg" width="45%" alt="Rotation LED Uhr zeigt 5:16 Uhr">
@@ -35,7 +35,7 @@ Die Original-Firmware gehört dem Hersteller und ist **nicht** enthalten. Du lä
 
 ## Was du brauchst
 
-- die fertig aufgebaute Uhr (Version **EC1838B**, steht auf der Platine)
+- die fertig aufgebaute Uhr (Version **EC1838B**, steht auf der Platine), zum Beispiel der [Bausatz von roboter-bausatz.de](https://www.roboter-bausatz.de/p/bausatz-rotation-led-uhr-ds1302)
 - ein **USB-Datenkabel** (reine Ladekabel funktionieren nicht)
 - einen PC mit [Python 3](https://www.python.org/downloads/) (unter Windows beim Installieren „Add Python to PATH“ anhaken). Weitere Pakete sind nicht nötig.
 - ein Programm zum Entpacken von RAR-Dateien, zum Beispiel [7-Zip](https://www.7-zip.org/)
