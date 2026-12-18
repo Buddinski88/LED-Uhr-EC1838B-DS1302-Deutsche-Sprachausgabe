@@ -4,13 +4,13 @@
 
 WAV, PCM unsigned 8 Bit, Mono, 11025 Hz. Die Firmware greift über die ersten beiden Ziffern im Dateinamen auf die Dateien zu.
 
-| Nr. | Original (Englisch) | Nach `sprachdateien.py` |
+| Nr. | Original (Englisch) | Deutsch (`sprachdateien/02`) |
 |---|---|---|
 | 00–20 | zero … twenty | null … zwanzig |
 | 21–27 | thirty … ninety | dreißig … neunzig |
 | 28 | hundred | hundert |
 | 29 | the time is | Die Zeit ist |
-| 30 | „o“ (wie in „eight o five“) | **ein** (aus dem Anfang von 01) |
+| 30 | „o“ (wie in „eight o five“) | **ein** (für „ein Uhr“, „einundzwanzig“) |
 | 31 | o'clock | Uhr |
 | 32 / 33 | AM / PM | vormittags / nachmittags |
 | 34 | and | und |
@@ -18,7 +18,7 @@ WAV, PCM unsigned 8 Bit, Mono, 11025 Hz. Die Firmware greift über die ersten be
 | 36 / 37 | degrees Celsius / Fahrenheit | Grad Celsius / Grad Fahrenheit |
 | 38 | minus | minus |
 
-Die Nummernzuordnung entspricht den Wörtern im Dateisatz, der für diesen Umbau verwendet wurde.
+Die deutschen Wörter wurden mit ElevenLabs als eine Aufnahme erzeugt, in Einzelwörter geschnitten, in der Lautstärke angeglichen und ins Format der Uhr gebracht.
 
 ## Firmware
 
